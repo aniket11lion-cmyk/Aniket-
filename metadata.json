@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Deepasha\u0027s Routine Tracker",
+  "description": "A minimalist, dark-themed routine tracker with a live clock, task scheduler, alarm toggle, and interactive audio alarms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
